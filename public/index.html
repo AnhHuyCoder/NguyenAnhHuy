@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salehub - Premium Fashion Store</title>
+
+    <!-- Google Fonts: Montserrat & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheets (Base desktop + mobile override under media query) -->
+    <link rel="stylesheet" href="css/styledesktop.css">
+    <link rel="stylesheet" href="css/stylemobile.css" media="screen and (max-width: 767.98px)">
+</head>
+
+<body>
+
+    <!-- Checkbox Hack for Pure CSS Mobile Menu Toggle -->
+    <input type="checkbox" id="menuToggleCheckbox">
+
+    <!-- ==========================================================================
+       1. DESKTOP HEADER (d-desktop-only)
+       ========================================================================== -->
+    <header class="site-header d-desktop-only">
+        <div class="header-black-main">
+            <div class="header-container">
+                <div class="header-left">
+                    <label for="menuToggleCheckbox" class="menu-hamburger-btn">
+                        <i class="fa-solid fa-bars bar-icon"></i>
+                        <i class="fa-solid fa-xmark close-icon" style="display: none;"></i>
+                        <span class="menu-text">MENU</span>
+                    </label>
+                    <span class="vertical-divider">|</span>
+                    <div class="header-socials">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="header-center">
+                    <a href="#" class="site-logo">Salehub</a>
+                </div>
+
+                <div class="header-right">
+                    <a href="#" class="header-icon-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="#" class="header-icon-btn"><i class="fa-regular fa-user"></i></a>
+                    <a href="#" class="header-icon-btn"><i class="fa-regular fa-heart"></i></a>
+                    <a href="#" class="header-icon-btn"><i class="fa-solid fa-bag-shopping"></i><span
+                            class="cart-badge">0</span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================================================
+       2. MOBILE HEADER (StyleMobile.css styles this, hidden on desktop via StyleDesktop.css)
+       ========================================================================== -->
+    <div class="header-mobile-wrapper">
+        <div class="header-mobile-logo">
+            <a href="#" class="mobile-logo-text">Salehub</a>
+        </div>
+        <div class="mobile-search-bar">
+            <input type="text" placeholder="What are you looking for ?">
+            <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <label for="menuToggleCheckbox" class="menu-hamburger-btn">
+            <div class="menu-icon-4bars bar-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <i class="fa-solid fa-xmark close-icon" style="display: none;"></i>
+        </label>
+    </div>
+
+    <!-- ==========================================================================
+       3. NAVIGATION BAR (Shared between desktop and mobile)
+       ========================================================================== -->
+    <nav class="sub-nav-bar" id="mainNav">
+        <div class="nav-container">
+            <ul class="nav-links-list">
+                <li><a href="#">DRESSES</a></li>
+                <li><a href="#">SHOES</a></li>
+                <li><a href="#">DENIM JACKET</a></li>
+                <li><a href="#">WINTER COATS</a></li>
+                <li><a href="#">CARDIGANS</a></li>
+                <li><a href="#">BLAZERS</a></li>
+                <li><a href="#">SWEATER DRESSES</a></li>
+                <li><a href="#">DENIM SHORTS</a></li>
+                <li><a href="#">T-SHIRTS</a></li>
+                <li><a href="#">ACCESSORIES</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- PROMO BANNER (Pale Yellow Banner) -->
+    <div class="promo-banner-bar">
+        <p>FREE SHIPPING FOR ORDER ABOVE $200. SHOP NOW !</p>
+    </div>
+
+    <!-- ==========================================================================
+       4. HERO BANNER
+       ========================================================================== -->
+    <section class="hero-section">
+        <div class="hero-slider">
+            <div class="hero-item">
+                <div class="hero-content-wrapper">
+                    <span class="sub-title">DRESSES AND JUMPSUITS</span>
+                    <h1 class="main-title">DAISY DRESS</h1>
+                    <a href="#" class="btn-shop-now">SHOP NOW</a>
+                </div>
+            </div>
+        </div>
+        <button class="slide-arrow prev"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slide-arrow next"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       5. MISSION SECTION
+       ========================================================================== */ -->
+    <section class="mission-section">
+        <div class="container">
+            <span class="section-tag">OUR MISSION</span>
+            <h2 class="mission-quote">We want to make sure you have the best shopping experience possible.</h2>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       6. SPLIT PROMOTION & RECOMMENDED PRODUCT
+       ========================================================================== -->
+    <section class="split-promo-section">
+        <div class="container">
+            <div class="grid-2">
+                <!-- Left Column: Large Model Image -->
+                <div class="split-banner-side">
+                    <img src="image/1.1.jpg" alt="Denim Back View Model" class="banner-img">
+                </div>
+                <!-- Right Column: Mickey Tee Recommended Box -->
+                <div class="recommended-side-wrapper">
+                    <div class="recommended-box">
+                        <span class="section-tag-sm">A MUST HAVE ITEM</span>
+                        <div class="product-img-wrapper">
+                            <img src="image/1.2.jpg" alt="Mickey Tee" class="product-img">
+                        </div>
+                        <div class="product-info12">
+                            <div class="star-rating12">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h4><a href="#" class="hover-underline">MICKEY TEE</a></h4>
+                            <div class="price12">$28.00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       7. TRENDING COLLECTION (Grid of 4 Products)
+       ========================================================================== -->
+    <section class="trending-collection">
+        <div class="container">
+            <h2 class="section-main-heading text-center">TRENDING COLLECTION</h2>
+            <div class="grid-4">
+                <!-- Product 1 -->
+                <div class="product-card-item">
+                    <div class="product-img-wrapper">
+                        <img src="image/2.jpg" alt="CASUAL GREEN SHIRT">
+                    </div>
+                    <div class="product-info">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4><a href="#" class="hover-underline">CASUAL GREEN SHIRT</a></h4>
+                        <div class="price">$32.00</div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card-item">
+                    <div class="product-img-wrapper">
+                        <img src="image/3.jpg" alt="DENIM JACKET">
+                    </div>
+                    <div class="product-info">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4><a href="#" class="hover-underline">DENIM JACKET</a></h4>
+                        <div class="price">$45.00</div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card-item">
+                    <div class="product-img-wrapper">
+                        <img src="image/4.jpg" alt="GREY SUIT BLAZER">
+                    </div>
+                    <div class="product-info">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4><a href="#" class="hover-underline">GREY SUIT BLAZER</a></h4>
+                        <div class="price">$59.00</div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card-item">
+                    <div class="product-img-wrapper">
+                        <img src="image/5.jpg" alt="GREEN UTILITY JACKET">
+                    </div>
+                    <div class="product-info">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4><a href="#" class="hover-underline">GREEN UTILITY JACKET</a></h4>
+                        <div class="price">$48.00</div>
+                    </div>
+                </div>
+            </div>
+            <div class="trending-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       8. LOUNGEWEAR SECTIONS (Alternating Splits)
+       ========================================================================== -->
+    <section class="loungewear-section-block">
+        <div class="container">
+
+            <!-- Loungewear Split 1: Model Sitting (Left) & Denim Jacket Product (Right) -->
+            <div class="grid-2 align-center-custom">
+                <!-- Left Side: Large Photo -->
+                <div class="split-banner-side">
+                    <img src="image/6.1.jpg" alt="Denim Jacket Model Sitting" class="banner-img">
+                </div>
+                <!-- Right Side: Product Box -->
+                <div class="recommended-side-wrapper">
+                    <div class="recommended-box">
+                        <span class="section-tag-sm">A MUST HAVE ITEM</span>
+                        <div class="product-img-wrapper">
+                            <img src="image/6.2.jpg" alt="Denim Jacket" class="product-img">
+                        </div>
+                        <div class="product-info12">
+                            <div class="star-rating12">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h4><a href="#" class="hover-underline">DENIM JACKET</a></h4>
+                            <div class="price12">$45.00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loungewear Split 2: Description Box (Left) & Lavender Model Lying Down (Right) -->
+            <div class="grid-2 align-center-custom" style="margin-top: 40px;">
+                <!-- Left Side: Text Box -->
+                <div class="loungewear-text-box">
+                    <span class="section-tag-sm">NEW COLLECTION</span>
+                    <h3 class="block-heading">LOUNGEWEAR</h3>
+                    <p class="block-description">
+                        Our loungewear collection is designed for comfort and style, perfect for relaxing at home or
+                        going out.
+                    </p>
+                    <a href="#" class="hover-arrow-btn text-black view-more-link">
+                        VIEW MORE <span class="arrow"><i class="fa-solid fa-arrow-right-long"></i></span>
+                    </a>
+                </div>
+                <!-- Right Side: Large Photo -->
+                <div class="loungewear-image-side">
+                    <img src="image/7.jpg" alt="Lavender Tracksuit Model" class="responsive-img">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       9. TEE SHOP (Grid of 4 Products)
+       ========================================================================== -->
+    <section class="tee-shop-section">
+        <div class="container">
+            <h2 class="section-main-heading text-center">TEE SHOP</h2>
+            <div class="grid-4">
+                <!-- Product 1 -->
+                <div class="product-card-item">
+                    <div class="product-img-wrapper">
+                        <img src="image/8.jpg" alt="BEIGE BLAZER">
+                    </div>
+                    <div class="product-info">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4><a href="#" class="hover-underline">BEIGE BLAZER</a></h4>
+                        <div class="price">$52.00</div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card-item">
+                    <div class="product-img-wrapper">
+                        <img src="image/9.jpg" alt="GREY SUIT">
+                    </div>
+                    <div class="product-info">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4><a href="#" class="hover-underline">GREY SUIT</a></h4>
+                        <div class="price">$75.00</div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card-item">
+                    <div class="product-img-wrapper">
+                        <img src="image/10.jpg" alt="PINK PANTSUIT">
+                    </div>
+                    <div class="product-info">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4><a href="#" class="hover-underline">PINK PANTSUIT</a></h4>
+                        <div class="price">$85.00</div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card-item">
+                    <div class="product-img-wrapper">
+                        <img src="image/11.jpg" alt="YELLOW BLAZER">
+                    </div>
+                    <div class="product-info">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4><a href="#" class="hover-underline">YELLOW BLAZER</a></h4>
+                        <div class="price">$65.00</div>
+                    </div>
+                </div>
+            </div>
+            <div class="trending-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       10. GENDER CATEGORIES (Women & Men side-by-side)
+       ========================================================================== -->
+    <section class="gender-banners-section">
+        <div class="container">
+            <div class="grid-2">
+                <!-- Women Banner -->
+                <div class="gender-banner-card">
+                    <img src="image/12.jpg" alt="Women collection">
+                    <a href="#" class="gender-btn" data-hover="SHOP WOMEN &rarr;">WOMEN</a>
+                </div>
+                <!-- Men Banner -->
+                <div class="gender-banner-card">
+                    <img src="image/13.jpg" alt="Men collection">
+                    <a href="#" class="gender-btn" data-hover="SHOP MEN &rarr;">MEN</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       11. FROM OUR BLOG
+       ========================================================================== -->
+    <section class="blog-section">
+        <div class="container">
+            <h2 class="section-main-heading text-center">FROM OUR BLOG</h2>
+            <div class="grid-2" style="gap: 40px;">
+                <!-- Blog Post 1 -->
+                <div class="blog-post-card">
+                    <div class="blog-img-wrapper">
+                        <img src="image/14.jpg" alt="Blog Post 1">
+                    </div>
+                    <div class="blog-card-content">
+                        <h4><a href="#" class="hover-underline">5 Sweet Outfit Ideas You'll Wear Well Beyond Valentine's
+                                Days</a></h4>
+                        <p>Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we already
+                            know it will be one to remember. Lorem ipsum dolor sit amet...</p>
+                        <div class="blog-divider"></div>
+                        <div class="blog-meta-wrapper">
+                            <span class="blog-meta"><i class="fa-solid fa-user"></i> BY VINOVA THEME</span>
+                            <span class="blog-meta"><i class="fa-regular fa-calendar"></i> 04 APR 2021</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog Post 2 -->
+                <div class="blog-post-card">
+                    <div class="blog-img-wrapper">
+                        <img src="image/15.jpg" alt="Blog Post 2">
+                    </div>
+                    <div class="blog-card-content">
+                        <h4><a href="#" class="hover-underline">5 Sweet Outfit Ideas You'll Wear Well Beyond Valentine's
+                                Days</a></h4>
+                        <p>Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we already
+                            know it will be one to remember. Lorem ipsum dolor sit amet...</p>
+                        <div class="blog-divider"></div>
+                        <div class="blog-meta-wrapper">
+                            <span class="blog-meta"><i class="fa-solid fa-user"></i> BY VINOVA THEME</span>
+                            <span class="blog-meta"><i class="fa-regular fa-calendar"></i> 04 APR 2021</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       12. TESTIMONIALS (FROM OUR CUSTOMERS)
+       ========================================================================== -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-main-heading text-center">FROM OUR CUSTOMERS</h2>
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-item">
+                    <div class="quote-icon">“</div>
+                    <div class="testimonial-content">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            Best purchase I've made this winter! The color and knitting are exquisite and it's so comfy!
+                            Went from NYC to Miami without ever taking it off. Super cute!!
+                        </p>
+                        <div class="client-info">
+                            <img src="image/17.jpg" alt="Christina M." class="client-avatar">
+                            <span class="client-name">— Christina M. / From Canada</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-item">
+                    <div class="quote-icon">“</div>
+                    <div class="testimonial-content">
+                        <div class="star-rating">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            Clothers are addicting! Love this brand and shoe. The arch support is wonderful and helps
+                            for long hours on your body. The narrow heel is wonderfully !
+                        </p>
+                        <div class="client-info">
+                            <img src="image/16.jpg" alt="Christina M." class="client-avatar">
+                            <span class="client-name">— Christina M. / From Canada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Testimonial Navigation Dots & Arrows -->
+            <div class="trending-dots d-desktop-only" style="margin-top: 40px;">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+            <div class="testimonial-arrows d-mobile-only">
+                <button class="testimonial-arrow prev" aria-label="Previous testimonial"><i
+                        class="fa-solid fa-chevron-left"></i></button>
+                <button class="testimonial-arrow next" aria-label="Next testimonial"><i
+                        class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       13. FOOTER SECTION
+       ========================================================================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <!-- Footer Top: Logo, Contact Info, Social Links -->
+            <div class="footer-top-row">
+                <div class="footer-brand-info">
+                    <a href="#" class="footer-logo">Salehub</a>
+                    <p class="footer-contact-text">We're available by phone <span>+123-456-789</span></p>
+                    <p class="footer-contact-text">info@example.com</p>
+                    <p class="footer-contact-text text-hours">Monday till Friday 10 to 6 EST</p>
+                </div>
+                <div class="footer-social-reserved">
+                    <span class="reserved-title">GET MORE RESERVED ON:</span>
+                    <div class="footer-social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Middle: Menu Columns & Newsletter -->
+            <div class="footer-middle-grid">
+                <!-- Column 1: ABOUT US -->
+                <div class="footer-menu-col">
+                    <h4>ABOUT US</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#">Factories</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <!-- Column 2: ORDERS AND RETURNS -->
+                <div class="footer-menu-col">
+                    <h4>ORDERS AND RETURNS</h4>
+                    <ul>
+                        <li><a href="#">Help and advice</a></li>
+                        <li><a href="#">Shippintg & Returns</a></li>
+                        <li><a href="#">Terms and conditions</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <!-- Column 3: MY ACCOUNT -->
+                <div class="footer-menu-col">
+                    <h4>MY ACCOUNT</h4>
+                    <ul>
+                        <li><a href="#">Login</a></li>
+                        <li><a href="#">Register</a></li>
+                        <li><a href="#">My Wishlist</a></li>
+                        <li><a href="#">Check Out</a></li>
+                    </ul>
+                </div>
+                <!-- Column 4: NEWSLETTER -->
+                <div class="footer-newsletter-col">
+                    <h4>NEWSLETTER</h4>
+                    <p class="newsletter-desc">Receive our weekly newsletter. For dietary content, fashion insider and
+                        the best offers.</p>
+                    <form action="#" class="newsletter-form-block" onsubmit="return false;">
+                        <input class="newsletter-input" type="email" placeholder="Email address">
+                        <button class="newsletter-submit-btn btn-newsletter-submit" type="submit">SIGN ME UP</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom: Copyright & Payment Methods -->
+            <div class="footer-bottom-row">
+                <p class="footer-copyright">Copyright &copy; 2021 Vinovathemes.</p>
+                <div class="footer-payment-methods">
+                    <img src="image/18.jpg" alt="American Express">
+                    <img src="image/19.jpg" alt="Mastercard">
+                    <img src="image/20.jpg" alt="Visa">
+                    <img src="image/21.jpg" alt="Paypal">
+                    <img src="image/22.jpg" alt="DBS">
+                </div>
+                <div class="footer-controls-right">
+                    <span class="currency-selector">Choose Currency : <strong>USD</strong></span>
+                    <!-- Pure HTML Smooth Scroll to Top link -->
+                    <a href="#" class="scroll-to-top-btn" title="Scroll to top"><i
+                            class="fa-solid fa-chevron-up"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
